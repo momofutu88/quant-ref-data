@@ -3,6 +3,10 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-11-30 03:26 · MIL OPEN GOOGLUSDT Long
+
+GOOGLUSDT Long 开于11-27 00:55 检出延迟4470.8分钟 entry=274.76333333 qty=120.0 lev=25
+
 ## 2026-11-30 02:30 · 🛰 红队情报 02:30
 
 🔪 SKHYUSDT 距 12% 第一刀仅 -2.31 个百分点（现反向 14.31%）
