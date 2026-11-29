@@ -5566,5 +5566,11 @@
   "time": 1795969808,
   "title": "🛰 红队情报 00:30",
   "message": "🔪 SKHYUSDT 距 12% 第一刀仅 -1.79 个百分点（现反向 13.79%）\n\n🔪 DRAMUSDT 距 12% 第一刀仅 1.15 个百分点（现反向 10.85%）"
+ },
+ {
+  "id": "Pb7botUwFqKW",
+  "time": 1795973380,
+  "title": "MIL OPEN GOOGLUSDT Long",
+  "message": "GOOGLUSDT Long 开于11-27 00:55 检出延迟4354.4分钟 entry=274.76333333 qty=120.0 lev=25"
  }
 ]
