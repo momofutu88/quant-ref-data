@@ -3,6 +3,54 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-01 23:39 · 🟡 源减仓→已同步 1000PEPEUSDT
+
+源减仓 1000PEPEUSDT|LONG: net 157.506→22.679 (剩14%)
+{'_err': 400, '_body': '{"code":-1111,"msg":"Precision is over the maximum defined for this asset."}'}
+
+## 2026-12-01 23:30 · 🟡 源减仓→已同步 1000PEPEUSDT
+
+源减仓 1000PEPEUSDT|LONG: net 163.972→162.225 (剩99%)
+{'_err': 400, '_body': '{"code":-1111,"msg":"Precision is over the maximum defined for this asset."}'}
+
+## 2026-12-01 23:25 · 🟡 源减仓→已同步 1000PEPEUSDT
+
+源减仓 1000PEPEUSDT|LONG: net 167.977→166.096 (剩99%)
+{'_err': 400, '_body': '{"code":-1111,"msg":"Precision is over the maximum defined for this asset."}'}
+
+## 2026-12-01 23:20 · ⚠️ 异常保护：已阻止一轮批量平仓
+
+本轮没有任何源信号，却要求平掉 1 笔仓位（1000PEPEUSDT）。
+失败源：无，且无任何源确认空仓。
+
+已跳过本轮平仓，仓位保持不动。若持续出现，请检查源接口。
+
+## 2026-12-01 23:20 · ⏳ 陈旧仓位不追
+
+等风来赢 的 1000PEPEUSDT 开仓已 12 小时（>12h），多为部分止盈后的尾仓，按纪律不追单，仅监控。
+
+## 2026-12-01 23:17 · 🛡️ 仓位被交易所止损单平掉
+
+检测到 1 笔仓位消失且非引擎主动平仓：BTCUSDT
+
+判定为条件止损单或强平触发，这些标的按流动性分级冷却 120~240 分钟内不再重开。
+源仍在持仓的话，这段时间我们不跟，避免反复挨打。
+
+## 2026-12-01 23:17 · 🔴 源平仓→已同步平掉 BTCUSDT
+
+源全平 BTCUSDT|LONG（net 7075.689→0）
+我们 0.03 已reduceOnly全平
+{'orderId': 1217364950418, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'SyYRbSRXwyPR6D0GnameaP', 'price': '0.00', 'origQty': '0.030', 'executedQty
+
+## 2026-12-01 23:06 · ⏳ 陈旧仓位不追
+
+等风来赢 的 ETHUSDT 开仓已 12 小时（>12h），多为部分止盈后的尾仓，按纪律不追单，仅监控。
+
+## 2026-12-01 22:47 · ⚠️ 下单失败
+
+ETHUSDT 下单失败 RuntimeError: POST /fapi/v1/order -> 400 {"code":-2019,"msg":"Margin is insufficient."}
+将自动重试，连续 3 次失败熔断 10 分钟。
+
 ## 2026-12-01 21:45 · 🛰 红队情报 21:45
 
 📰 [英伟达] 携手SpaceX打造太空数据中心，英伟达密集披露多项业务进展 (8.5小时前)
