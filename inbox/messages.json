@@ -6502,5 +6502,17 @@
   "time": 1796139547,
   "title": "🟡 源减仓→已同步 1000PEPEUSDT",
   "message": "源减仓 1000PEPEUSDT|LONG: net 157.506→22.679 (剩14%)\n{'_err': 400, '_body': '{\"code\":-1111,\"msg\":\"Precision is over the maximum defined for this asset.\"}'}"
+ },
+ {
+  "id": "5EOkvSXc9ex7",
+  "time": 1796144407,
+  "title": "🛰 红队情报 01:00",
+  "message": "💸 ANTUSDT 资金费率异常 -0.036%（年化约 39%），持仓成本要盯"
+ },
+ {
+  "id": "EB2ikxzTwOp2",
+  "time": 1796147106,
+  "title": "🛰 红队情报 01:45",
+  "message": "⚡ ANTUSDT 24h 10.27%（阈值 ±10%），现价 111.97436375"
  }
 ]
