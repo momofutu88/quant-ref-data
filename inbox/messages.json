@@ -6448,5 +6448,59 @@
   "time": 1796132708,
   "title": "🛰 红队情报 21:45",
   "message": "📰 [英伟达] 携手SpaceX打造太空数据中心，英伟达密集披露多项业务进展 (8.5小时前)"
+ },
+ {
+  "id": "hVypM0D3Csld",
+  "time": 1796136478,
+  "title": "⚠️ 下单失败",
+  "message": "ETHUSDT 下单失败 RuntimeError: POST /fapi/v1/order -> 400 {\"code\":-2019,\"msg\":\"Margin is insufficient.\"}\n将自动重试，连续 3 次失败熔断 10 分钟。"
+ },
+ {
+  "id": "wnXD2aleuJyU",
+  "time": 1796137587,
+  "title": "⏳ 陈旧仓位不追",
+  "message": "等风来赢 的 ETHUSDT 开仓已 12 小时（>12h），多为部分止盈后的尾仓，按纪律不追单，仅监控。"
+ },
+ {
+  "id": "TnLObQWeVmQj",
+  "time": 1796138253,
+  "title": "🔴 源平仓→已同步平掉 BTCUSDT",
+  "message": "源全平 BTCUSDT|LONG（net 7075.689→0）\n我们 0.03 已reduceOnly全平\n{'orderId': 1217364950418, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'SyYRbSRXwyPR6D0GnameaP', 'price': '0.00', 'origQty': '0.030', 'executedQty"
+ },
+ {
+  "id": "Zw9OXoM2pfSY",
+  "time": 1796138255,
+  "title": "🛡️ 仓位被交易所止损单平掉",
+  "message": "检测到 1 笔仓位消失且非引擎主动平仓：BTCUSDT\n\n判定为条件止损单或强平触发，这些标的按流动性分级冷却 120~240 分钟内不再重开。\n源仍在持仓的话，这段时间我们不跟，避免反复挨打。"
+ },
+ {
+  "id": "GAgpWXxfqoys",
+  "time": 1796138412,
+  "title": "⏳ 陈旧仓位不追",
+  "message": "等风来赢 的 1000PEPEUSDT 开仓已 12 小时（>12h），多为部分止盈后的尾仓，按纪律不追单，仅监控。"
+ },
+ {
+  "id": "aJxAgi6RAmZY",
+  "time": 1796138421,
+  "title": "⚠️ 异常保护：已阻止一轮批量平仓",
+  "message": "本轮没有任何源信号，却要求平掉 1 笔仓位（1000PEPEUSDT）。\n失败源：无，且无任何源确认空仓。\n\n已跳过本轮平仓，仓位保持不动。若持续出现，请检查源接口。"
+ },
+ {
+  "id": "jAjOdj7vE8b4",
+  "time": 1796138725,
+  "title": "🟡 源减仓→已同步 1000PEPEUSDT",
+  "message": "源减仓 1000PEPEUSDT|LONG: net 167.977→166.096 (剩99%)\n{'_err': 400, '_body': '{\"code\":-1111,\"msg\":\"Precision is over the maximum defined for this asset.\"}'}"
+ },
+ {
+  "id": "ZGug9JrGHkY6",
+  "time": 1796139014,
+  "title": "🟡 源减仓→已同步 1000PEPEUSDT",
+  "message": "源减仓 1000PEPEUSDT|LONG: net 163.972→162.225 (剩99%)\n{'_err': 400, '_body': '{\"code\":-1111,\"msg\":\"Precision is over the maximum defined for this asset.\"}'}"
+ },
+ {
+  "id": "iCSPUMSzCLWf",
+  "time": 1796139547,
+  "title": "🟡 源减仓→已同步 1000PEPEUSDT",
+  "message": "源减仓 1000PEPEUSDT|LONG: net 157.506→22.679 (剩14%)\n{'_err': 400, '_body': '{\"code\":-1111,\"msg\":\"Precision is over the maximum defined for this asset.\"}'}"
  }
 ]
