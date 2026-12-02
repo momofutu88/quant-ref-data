@@ -6538,5 +6538,17 @@
   "time": 1796173206,
   "title": "🛰 红队情报 09:00",
   "message": "💸 NVDAUSDT 资金费率异常 -0.160%（年化约 175%），持仓成本要盯"
+ },
+ {
+  "id": "h1G9RdzrDLtl",
+  "time": 1796187333,
+  "title": "⚠️ 异常保护：已阻止一轮批量平仓",
+  "message": "本轮没有任何源信号，却要求平掉 1 笔仓位（ANTUSDT）。\n失败源：无，且无任何源确认空仓。\n\n已跳过本轮平仓，仓位保持不动。若持续出现，请检查源接口。"
+ },
+ {
+  "id": "ZthRLfnXgKC7",
+  "time": 1796187335,
+  "title": "MIL OPEN SKHYNIXUSDT Short",
+  "message": "SKHYNIXUSDT Short 开于12-02 06:40 检出延迟374.8分钟 entry=974.156 qty=25.0 lev=20"
  }
 ]
