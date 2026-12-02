@@ -6550,5 +6550,11 @@
   "time": 1796187335,
   "title": "MIL OPEN SKHYNIXUSDT Short",
   "message": "SKHYNIXUSDT Short 开于12-02 06:40 检出延迟374.8分钟 entry=974.156 qty=25.0 lev=20"
+ },
+ {
+  "id": "DJR9MaEqzLel",
+  "time": 1796202602,
+  "title": "考察结算: Sky株式会社 平仓 CLUSDT +0.0U(模拟)",
+  "message": "入场 82.1083 -> 出场 86.5187 | 源口径 +0U | 模拟名义 0.0U 盈亏 +0.0U"
  }
 ]
