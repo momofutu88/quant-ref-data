@@ -3,6 +3,10 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-02 17:10 · 考察结算: Sky株式会社 平仓 CLUSDT +0.0U(模拟)
+
+入场 82.1083 -> 出场 86.5187 | 源口径 +0U | 模拟名义 0.0U 盈亏 +0.0U
+
 ## 2026-12-02 12:55 · MIL OPEN SKHYNIXUSDT Short
 
 SKHYNIXUSDT Short 开于12-02 06:40 检出延迟374.8分钟 entry=974.156 qty=25.0 lev=20
