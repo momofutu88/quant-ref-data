@@ -3,6 +3,15 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-05 05:01 · 🟡 源减仓→已同步 ANTUSDT
+
+源减仓 ANTUSDT|SHORT: net 2763.531→1176.744 (剩43%)
+{'orderId': 582038243, 'symbol': 'ANTUSDT', 'status': 'FILLED', 'clientOrderId': '9RGfBXkWCXxCUpVpHhhkIJ', 'price': '0.00000', 'origQty': '3.80', 'executedQty':
+
+## 2026-12-05 04:30 · 考察: Sky株式会社 开仓 SOLUSDT
+
+Sky株式会社 新开 SOLUSDT | 源名义 24440U | 模拟(1000U口径) 15.4U | 入场约 61
+
 ## 2026-12-05 01:35 · MIL OPEN LITEUSDT Long
 
 LITEUSDT Long 开于12-04 21:35 检出延迟239.9分钟 entry=571.54 qty=10.0 lev=20
