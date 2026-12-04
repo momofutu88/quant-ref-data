@@ -6718,5 +6718,17 @@
   "time": 1796418083,
   "title": "🟡 源减仓→已同步 ANTUSDT",
   "message": "源减仓 ANTUSDT|SHORT: net 2763.531→1176.744 (剩43%)\n{'orderId': 582038243, 'symbol': 'ANTUSDT', 'status': 'FILLED', 'clientOrderId': '9RGfBXkWCXxCUpVpHhhkIJ', 'price': '0.00000', 'origQty': '3.80', 'executedQty':"
+ },
+ {
+  "id": "aSoE7Pn3whcl",
+  "time": 1796424011,
+  "title": "⚠️ 读取账户权益失败",
+  "message": "已连续读不到账户权益，本轮跳过风控与下单。\n原因可能是 API 限频、密钥失效或网络异常。\n此期间不会开新仓，也不会平仓。"
+ },
+ {
+  "id": "41dX5EZEHuh4",
+  "time": 1796424951,
+  "title": "⚠️ 异常保护：已阻止一轮批量平仓",
+  "message": "本轮没有任何源信号，却要求平掉 1 笔仓位（ANTUSDT）。\n失败源：无，且无任何源确认空仓。\n\n已跳过本轮平仓，仓位保持不动。若持续出现，请检查源接口。"
  }
 ]
