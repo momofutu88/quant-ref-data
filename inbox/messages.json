@@ -6694,5 +6694,17 @@
   "time": 1796385617,
   "title": "TDS引擎在线",
   "message": "权益=275.05U | 本轮信号=0 | 日志0s前更新 | halted=False"
+ },
+ {
+  "id": "dWfSkY6YA3sr",
+  "time": 1796403349,
+  "title": "⚠️ 异常保护：已阻止一轮批量平仓",
+  "message": "本轮没有任何源信号，却要求平掉 1 笔仓位（ANTUSDT）。\n失败源：无，且无任何源确认空仓。\n\n已跳过本轮平仓，仓位保持不动。若持续出现，请检查源接口。"
+ },
+ {
+  "id": "BoKO6VEm0eTN",
+  "time": 1796405700,
+  "title": "MIL OPEN LITEUSDT Long",
+  "message": "LITEUSDT Long 开于12-04 21:35 检出延迟239.9分钟 entry=571.54 qty=10.0 lev=20"
  }
 ]
