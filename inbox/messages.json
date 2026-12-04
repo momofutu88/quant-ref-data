@@ -6706,5 +6706,17 @@
   "time": 1796405700,
   "title": "MIL OPEN LITEUSDT Long",
   "message": "LITEUSDT Long 开于12-04 21:35 检出延迟239.9分钟 entry=571.54 qty=10.0 lev=20"
+ },
+ {
+  "id": "M5e4GHV7cafQ",
+  "time": 1796416202,
+  "title": "考察: Sky株式会社 开仓 SOLUSDT",
+  "message": "Sky株式会社 新开 SOLUSDT | 源名义 24440U | 模拟(1000U口径) 15.4U | 入场约 61"
+ },
+ {
+  "id": "QlOKofpotRYC",
+  "time": 1796418083,
+  "title": "🟡 源减仓→已同步 ANTUSDT",
+  "message": "源减仓 ANTUSDT|SHORT: net 2763.531→1176.744 (剩43%)\n{'orderId': 582038243, 'symbol': 'ANTUSDT', 'status': 'FILLED', 'clientOrderId': '9RGfBXkWCXxCUpVpHhhkIJ', 'price': '0.00000', 'origQty': '3.80', 'executedQty':"
  }
 ]
