@@ -6760,5 +6760,11 @@
   "time": 1796583164,
   "title": "TDS引擎异常",
   "message": "service=inactive\nunknown | 日志滞后=48s | 权益=?U | halted=False"
+ },
+ {
+  "id": "osPsQ1mZMYcC",
+  "time": 1796589695,
+  "title": "MIL OPEN GOOGLUSDT Long",
+  "message": "GOOGLUSDT Long 开于12-05 02:13 检出延迟3028.4分钟 entry=281.91333333 qty=90.0 lev=25"
  }
 ]
