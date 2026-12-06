@@ -6754,5 +6754,11 @@
   "time": 1796570646,
   "title": "MIL OPEN LITEUSDT Long",
   "message": "LITEUSDT Long 开于12-05 06:47 检出延迟2437.0分钟 entry=565.54267 qty=20.0 lev=20"
+ },
+ {
+  "id": "l1H4yVUvefpQ",
+  "time": 1796583164,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=48s | 权益=?U | halted=False"
  }
 ]
