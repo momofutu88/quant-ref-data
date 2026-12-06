@@ -3,6 +3,18 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-06 23:24 · MIL OPEN NVDAUSDT Long
+
+NVDAUSDT Long 开于12-03 01:45 检出延迟5618.1分钟 entry=146.126 qty=100.0 lev=50
+
+## 2026-12-06 23:24 · MIL OPEN LITEUSDT Long
+
+LITEUSDT Long 开于12-05 06:47 检出延迟2437.0分钟 entry=565.54267 qty=20.0 lev=20
+
+## 2026-12-06 22:45 · 考察: Sky株式会社 开仓 MUUSDT
+
+Sky株式会社 新开 MUUSDT | 源名义 855U | 模拟(1000U口径) 0.6U | 入场约 750
+
 ## 2026-12-06 18:05 · 考察: Sky株式会社 开仓 BTCUSDT
 
 Sky株式会社 新开 BTCUSDT | 源名义 2688U | 模拟(1000U口径) 2.0U | 入场约 44800
