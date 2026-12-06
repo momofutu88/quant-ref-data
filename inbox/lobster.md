@@ -3,6 +3,11 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-07 02:52 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=48s | 权益=?U | halted=False
+
 ## 2026-12-06 23:24 · MIL OPEN NVDAUSDT Long
 
 NVDAUSDT Long 开于12-03 01:45 检出延迟5618.1分钟 entry=146.126 qty=100.0 lev=50
