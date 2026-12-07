@@ -3,6 +3,16 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-07 23:41 · 🟡 源减仓→已同步 BTCUSDT
+
+源减仓 BTCUSDT|SHORT: net 2741.861→59.332 (剩2%)
+None
+
+## 2026-12-07 23:41 · 🟡 源减仓→已同步 BTCUSDT
+
+源减仓 BTCUSDT|SHORT: net 5477.365→2741.861 (剩50%)
+{'orderId': 1224613102465, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'z8gjbzK7S3lGZ7LPMtAiph', 'price': '0.00', 'origQty': '0.020', 'executedQty
+
 ## 2026-12-07 20:53 · MIL OPEN NETUSDT Short
 
 NETUSDT Short 开于12-04 08:35 检出延迟5057.5分钟 entry=379.11671622 qty=148.0 lev=4
