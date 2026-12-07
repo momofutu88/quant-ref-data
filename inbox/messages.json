@@ -6772,5 +6772,35 @@
   "time": 1796601603,
   "title": "TDS引擎在线",
   "message": "权益=522.97U | 本轮信号=0 | 日志4s前更新 | halted=False"
+ },
+ {
+  "id": "wuVgaOtqTmr4",
+  "time": 1796605206,
+  "title": "带单池周巡检",
+  "message": "候选 26｜合格 6｜跟单者亏损 16\n· 富一次就足够 人均+556U 夏普4.89 高杠杆\n· 青锋断势 人均+243U 夏普3.01 高杠杆\n· 爽翻天 人均+211U 夏普3.96 10-20x"
+ },
+ {
+  "id": "KtUlVce4hsch",
+  "time": 1796605521,
+  "title": "🟡 源减仓→已同步 ETHUSDT",
+  "message": "源减仓 ETHUSDT|LONG: net 1600.518→779.441 (剩49%)\n{'orderId': 8389766336487802127, 'symbol': 'ETHUSDT', 'status': 'FILLED', 'clientOrderId': 'QtiBjj2A2FrGzVoLnwexu7', 'price': '0.00', 'origQty': '0.280', 'execu"
+ },
+ {
+  "id": "SomOYwWBTpNG",
+  "time": 1796605522,
+  "title": "🟡 源减仓→已同步 BTCUSDT",
+  "message": "源减仓 BTCUSDT|LONG: net 1763.011→1165.277 (剩66%)\n{'orderId': 1223942516478, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'dVZoOZm1bj9L16YIHY5ssO', 'price': '0.00', 'origQty': '0.010', 'executedQty"
+ },
+ {
+  "id": "FVS7mYlDfQUF",
+  "time": 1796605886,
+  "title": "🔴 源平仓→已同步平掉 ETHUSDT",
+  "message": "源全平 ETHUSDT|LONG（net 779.441→0）\n我们 0.288 已reduceOnly全平\n{'orderId': 8389766336491337348, 'symbol': 'ETHUSDT', 'status': 'FILLED', 'clientOrderId': '2DDqCjm9WQqyylmyX3FJa0', 'price': '0.00', 'origQty': '0.288', 'execu"
+ },
+ {
+  "id": "Dx84Agx00TOF",
+  "time": 1796605887,
+  "title": "🟡 源减仓→已同步 BTCUSDT",
+  "message": "源减仓 BTCUSDT|LONG: net 1165.277→660.425 (剩57%)\n{'orderId': 1223947137683, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'Prnxad9sumGKUe75ZOfOKc', 'price': '0.00', 'origQty': '0.009', 'executedQty"
  }
 ]
