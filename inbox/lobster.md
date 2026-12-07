@@ -3,6 +3,14 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-07 20:53 · MIL OPEN NETUSDT Short
+
+NETUSDT Short 开于12-04 08:35 检出延迟5057.5分钟 entry=379.11671622 qty=148.0 lev=4
+
+## 2026-12-07 20:00 · TDS引擎在线
+
+权益=566.71U | 本轮信号=2 | 日志2s前更新 | halted=False
+
 ## 2026-12-07 09:11 · 🟡 源减仓→已同步 BTCUSDT
 
 源减仓 BTCUSDT|LONG: net 1165.277→660.425 (剩57%)
