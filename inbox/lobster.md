@@ -3,6 +3,12 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-08 04:21 · 🔴 源平仓→已同步平掉 BTCUSDT
+
+源全平 BTCUSDT|SHORT（net 59.332→0）
+我们 -0.002 已reduceOnly全平
+None
+
 ## 2026-12-07 23:41 · 🟡 源减仓→已同步 BTCUSDT
 
 源减仓 BTCUSDT|SHORT: net 2741.861→59.332 (剩2%)
