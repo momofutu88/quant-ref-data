@@ -3,6 +3,10 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-07 08:00 · TDS引擎在线
+
+权益=522.97U | 本轮信号=0 | 日志4s前更新 | halted=False
+
 ## 2026-12-07 04:41 · MIL OPEN GOOGLUSDT Long
 
 GOOGLUSDT Long 开于12-05 02:13 检出延迟3028.4分钟 entry=281.91333333 qty=90.0 lev=25
