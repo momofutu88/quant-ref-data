@@ -6802,5 +6802,17 @@
   "time": 1796605887,
   "title": "🟡 源减仓→已同步 BTCUSDT",
   "message": "源减仓 BTCUSDT|LONG: net 1165.277→660.425 (剩57%)\n{'orderId': 1223947137683, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'Prnxad9sumGKUe75ZOfOKc', 'price': '0.00', 'origQty': '0.009', 'executedQty"
+ },
+ {
+  "id": "7p0enZhIScLr",
+  "time": 1796644803,
+  "title": "TDS引擎在线",
+  "message": "权益=566.71U | 本轮信号=2 | 日志2s前更新 | halted=False"
+ },
+ {
+  "id": "UlfDrF7CUKTw",
+  "time": 1796648007,
+  "title": "MIL OPEN NETUSDT Short",
+  "message": "NETUSDT Short 开于12-04 08:35 检出延迟5057.5分钟 entry=379.11671622 qty=148.0 lev=4"
  }
 ]
