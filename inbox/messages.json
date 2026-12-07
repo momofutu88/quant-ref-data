@@ -6814,5 +6814,17 @@
   "time": 1796648007,
   "title": "MIL OPEN NETUSDT Short",
   "message": "NETUSDT Short 开于12-04 08:35 检出延迟5057.5分钟 entry=379.11671622 qty=148.0 lev=4"
+ },
+ {
+  "id": "OHgtCvtJMXo1",
+  "time": 1796658065,
+  "title": "🟡 源减仓→已同步 BTCUSDT",
+  "message": "源减仓 BTCUSDT|SHORT: net 5477.365→2741.861 (剩50%)\n{'orderId': 1224613102465, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'z8gjbzK7S3lGZ7LPMtAiph', 'price': '0.00', 'origQty': '0.020', 'executedQty"
+ },
+ {
+  "id": "d26qqCB4GDPf",
+  "time": 1796658096,
+  "title": "🟡 源减仓→已同步 BTCUSDT",
+  "message": "源减仓 BTCUSDT|SHORT: net 2741.861→59.332 (剩2%)\nNone"
  }
 ]
