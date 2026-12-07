@@ -6826,5 +6826,11 @@
   "time": 1796658096,
   "title": "🟡 源减仓→已同步 BTCUSDT",
   "message": "源减仓 BTCUSDT|SHORT: net 2741.861→59.332 (剩2%)\nNone"
+ },
+ {
+  "id": "6XAwJqzvDFKB",
+  "time": 1796674910,
+  "title": "🔴 源平仓→已同步平掉 BTCUSDT",
+  "message": "源全平 BTCUSDT|SHORT（net 59.332→0）\n我们 -0.002 已reduceOnly全平\nNone"
  }
 ]
