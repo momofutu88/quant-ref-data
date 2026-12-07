@@ -3,6 +3,34 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-07 09:11 · 🟡 源减仓→已同步 BTCUSDT
+
+源减仓 BTCUSDT|LONG: net 1165.277→660.425 (剩57%)
+{'orderId': 1223947137683, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'Prnxad9sumGKUe75ZOfOKc', 'price': '0.00', 'origQty': '0.009', 'executedQty
+
+## 2026-12-07 09:11 · 🔴 源平仓→已同步平掉 ETHUSDT
+
+源全平 ETHUSDT|LONG（net 779.441→0）
+我们 0.288 已reduceOnly全平
+{'orderId': 8389766336491337348, 'symbol': 'ETHUSDT', 'status': 'FILLED', 'clientOrderId': '2DDqCjm9WQqyylmyX3FJa0', 'price': '0.00', 'origQty': '0.288', 'execu
+
+## 2026-12-07 09:05 · 🟡 源减仓→已同步 BTCUSDT
+
+源减仓 BTCUSDT|LONG: net 1763.011→1165.277 (剩66%)
+{'orderId': 1223942516478, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'dVZoOZm1bj9L16YIHY5ssO', 'price': '0.00', 'origQty': '0.010', 'executedQty
+
+## 2026-12-07 09:05 · 🟡 源减仓→已同步 ETHUSDT
+
+源减仓 ETHUSDT|LONG: net 1600.518→779.441 (剩49%)
+{'orderId': 8389766336487802127, 'symbol': 'ETHUSDT', 'status': 'FILLED', 'clientOrderId': 'QtiBjj2A2FrGzVoLnwexu7', 'price': '0.00', 'origQty': '0.280', 'execu
+
+## 2026-12-07 09:00 · 带单池周巡检
+
+候选 26｜合格 6｜跟单者亏损 16
+· 富一次就足够 人均+556U 夏普4.89 高杠杆
+· 青锋断势 人均+243U 夏普3.01 高杠杆
+· 爽翻天 人均+211U 夏普3.96 10-20x
+
 ## 2026-12-07 08:00 · TDS引擎在线
 
 权益=522.97U | 本轮信号=0 | 日志4s前更新 | halted=False
