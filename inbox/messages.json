@@ -6832,5 +6832,11 @@
   "time": 1796674910,
   "title": "🔴 源平仓→已同步平掉 BTCUSDT",
   "message": "源全平 BTCUSDT|SHORT（net 59.332→0）\n我们 -0.002 已reduceOnly全平\nNone"
+ },
+ {
+  "id": "pUDkdqLnelek",
+  "time": 1796698773,
+  "title": "MIL OPEN KORUUSDT Long",
+  "message": "KORUUSDT Long 开于12-07 08:32 检出延迟1587.2分钟 entry=7.016 qty=1000.0 lev=20"
  }
 ]
