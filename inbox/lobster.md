@@ -3,6 +3,10 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-08 10:59 · MIL OPEN KORUUSDT Long
+
+KORUUSDT Long 开于12-07 08:32 检出延迟1587.2分钟 entry=7.016 qty=1000.0 lev=20
+
 ## 2026-12-08 04:21 · 🔴 源平仓→已同步平掉 BTCUSDT
 
 源全平 BTCUSDT|SHORT（net 59.332→0）
