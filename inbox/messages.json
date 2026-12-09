@@ -6838,5 +6838,11 @@
   "time": 1796698773,
   "title": "MIL OPEN KORUUSDT Long",
   "message": "KORUUSDT Long 开于12-07 08:32 检出延迟1587.2分钟 entry=7.016 qty=1000.0 lev=20"
+ },
+ {
+  "id": "rsgO2TtubCC8",
+  "time": 1796791572,
+  "title": "⚠️ 异常保护：已阻止一轮批量平仓",
+  "message": "本轮没有任何源信号，却要求平掉 1 笔仓位（NVDAUSDT）。\n失败源：不要归零-，且无任何源确认空仓。\n\n已跳过本轮平仓，仓位保持不动。若持续出现，请检查源接口。"
  }
 ]
