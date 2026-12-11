@@ -3,6 +3,636 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-11 15:23 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3808s | 权益=?U | halted=False
+
+## 2026-12-11 15:18 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3490s | 权益=?U | halted=False
+
+## 2026-12-11 15:13 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3180s | 权益=?U | halted=False
+
+## 2026-12-11 15:08 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2879s | 权益=?U | halted=False
+
+## 2026-12-11 15:03 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2579s | 权益=?U | halted=False
+
+## 2026-12-11 14:57 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2256s | 权益=?U | halted=False
+
+## 2026-12-11 14:52 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1949s | 权益=?U | halted=False
+
+## 2026-12-11 14:47 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1640s | 权益=?U | halted=False
+
+## 2026-12-11 14:42 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1320s | 权益=?U | halted=False
+
+## 2026-12-11 14:37 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1019s | 权益=?U | halted=False
+
+## 2026-12-11 14:32 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=719s | 权益=?U | halted=False
+
+## 2026-12-11 14:26 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=410s | 权益=?U | halted=False
+
+## 2026-12-11 14:21 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=93s | 权益=?U | halted=False
+
+## 2026-12-11 14:16 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3990s | 权益=?U | halted=False
+
+## 2026-12-11 14:11 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3685s | 权益=?U | halted=False
+
+## 2026-12-11 14:06 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3380s | 权益=?U | halted=False
+
+## 2026-12-11 14:01 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3060s | 权益=?U | halted=False
+
+## 2026-12-11 13:56 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2759s | 权益=?U | halted=False
+
+## 2026-12-11 13:51 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2459s | 权益=?U | halted=False
+
+## 2026-12-11 13:46 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2159s | 权益=?U | halted=False
+
+## 2026-12-11 13:40 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1847s | 权益=?U | halted=False
+
+## 2026-12-11 13:35 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1531s | 权益=?U | halted=False
+
+## 2026-12-11 13:30 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1230s | 权益=?U | halted=False
+
+## 2026-12-11 13:25 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=920s | 权益=?U | halted=False
+
+## 2026-12-11 13:20 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=617s | 权益=?U | halted=False
+
+## 2026-12-11 13:15 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=315s | 权益=?U | halted=False
+
+## 2026-12-11 13:10 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3600s | 权益=?U | halted=False
+
+## 2026-12-11 13:05 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3299s | 权益=?U | halted=False
+
+## 2026-12-11 12:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2994s | 权益=?U | halted=False
+
+## 2026-12-11 12:54 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2670s | 权益=?U | halted=False
+
+## 2026-12-11 12:49 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2369s | 权益=?U | halted=False
+
+## 2026-12-11 12:44 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2065s | 权益=?U | halted=False
+
+## 2026-12-11 12:39 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1752s | 权益=?U | halted=False
+
+## 2026-12-11 12:34 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1439s | 权益=?U | halted=False
+
+## 2026-12-11 12:28 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1110s | 权益=?U | halted=False
+
+## 2026-12-11 12:23 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=807s | 权益=?U | halted=False
+
+## 2026-12-11 12:18 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=490s | 权益=?U | halted=False
+
+## 2026-12-11 12:13 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=179s | 权益=?U | halted=False
+
+## 2026-12-11 12:07 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3471s | 权益=?U | halted=False
+
+## 2026-12-11 12:02 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3153s | 权益=?U | halted=False
+
+## 2026-12-11 11:57 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2851s | 权益=?U | halted=False
+
+## 2026-12-11 11:52 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2542s | 权益=?U | halted=False
+
+## 2026-12-11 11:47 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2241s | 权益=?U | halted=False
+
+## 2026-12-11 11:42 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1920s | 权益=?U | halted=False
+
+## 2026-12-11 11:37 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1620s | 权益=?U | halted=False
+
+## 2026-12-11 11:32 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1320s | 权益=?U | halted=False
+
+## 2026-12-11 11:26 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=991s | 权益=?U | halted=False
+
+## 2026-12-11 11:21 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=661s | 权益=?U | halted=False
+
+## 2026-12-11 11:16 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=361s | 权益=?U | halted=False
+
+## 2026-12-11 11:11 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=61s | 权益=?U | halted=False
+
+## 2026-12-11 11:06 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3361s | 权益=?U | halted=False
+
+## 2026-12-11 11:01 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3060s | 权益=?U | halted=False
+
+## 2026-12-11 10:55 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2752s | 权益=?U | halted=False
+
+## 2026-12-11 10:50 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2431s | 权益=?U | halted=False
+
+## 2026-12-11 10:45 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2101s | 权益=?U | halted=False
+
+## 2026-12-11 10:40 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1801s | 权益=?U | halted=False
+
+## 2026-12-11 10:35 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1501s | 权益=?U | halted=False
+
+## 2026-12-11 10:30 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1201s | 权益=?U | halted=False
+
+## 2026-12-11 10:25 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=900s | 权益=?U | halted=False
+
+## 2026-12-11 10:20 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=600s | 权益=?U | halted=False
+
+## 2026-12-11 10:15 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=300s | 权益=?U | halted=False
+
+## 2026-12-11 10:10 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3599s | 权益=?U | halted=False
+
+## 2026-12-11 10:04 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3271s | 权益=?U | halted=False
+
+## 2026-12-11 09:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2943s | 权益=?U | halted=False
+
+## 2026-12-11 09:54 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2640s | 权益=?U | halted=False
+
+## 2026-12-11 09:49 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2340s | 权益=?U | halted=False
+
+## 2026-12-11 09:44 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2040s | 权益=?U | halted=False
+
+## 2026-12-11 09:38 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1711s | 权益=?U | halted=False
+
+## 2026-12-11 09:33 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1411s | 权益=?U | halted=False
+
+## 2026-12-11 09:28 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1110s | 权益=?U | halted=False
+
+## 2026-12-11 09:23 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=800s | 权益=?U | halted=False
+
+## 2026-12-11 09:18 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=480s | 权益=?U | halted=False
+
+## 2026-12-11 09:13 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=180s | 权益=?U | halted=False
+
+## 2026-12-11 09:07 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=471s | 权益=?U | halted=False
+
+## 2026-12-11 09:02 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=150s | 权益=?U | halted=False
+
+## 2026-12-11 08:57 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1331s | 权益=?U | halted=False
+
+## 2026-12-11 08:52 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1020s | 权益=?U | halted=False
+
+## 2026-12-11 08:47 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=720s | 权益=?U | halted=False
+
+## 2026-12-11 08:41 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=391s | 权益=?U | halted=False
+
+## 2026-12-11 08:36 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=86s | 权益=?U | halted=False
+
+## 2026-12-11 08:31 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1860s | 权益=?U | halted=False
+
+## 2026-12-11 08:26 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1560s | 权益=?U | halted=False
+
+## 2026-12-11 08:21 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1260s | 权益=?U | halted=False
+
+## 2026-12-11 08:16 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=959s | 权益=?U | halted=False
+
+## 2026-12-11 08:11 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=659s | 权益=?U | halted=False
+
+## 2026-12-11 08:06 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=359s | 权益=?U | halted=False
+
+## 2026-12-11 08:00 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=51s | 权益=?U | halted=False
+
+## 2026-12-11 07:55 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=641s | 权益=?U | halted=False
+
+## 2026-12-11 07:50 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=328s | 权益=?U | halted=False
+
+## 2026-12-11 07:45 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2698s | 权益=?U | halted=False
+
+## 2026-12-11 07:39 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2381s | 权益=?U | halted=False
+
+## 2026-12-11 07:34 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2067s | 权益=?U | halted=False
+
+## 2026-12-11 07:29 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1758s | 权益=?U | halted=False
+
+## 2026-12-11 07:24 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1437s | 权益=?U | halted=False
+
+## 2026-12-11 07:18 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1108s | 权益=?U | halted=False
+
+## 2026-12-11 07:13 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=808s | 权益=?U | halted=False
+
+## 2026-12-11 07:08 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=495s | 权益=?U | halted=False
+
+## 2026-12-11 07:03 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=177s | 权益=?U | halted=False
+
+## 2026-12-11 06:57 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=4053s | 权益=?U | halted=False
+
+## 2026-12-11 06:52 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3750s | 权益=?U | halted=False
+
+## 2026-12-11 06:47 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3441s | 权益=?U | halted=False
+
+## 2026-12-11 06:42 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3120s | 权益=?U | halted=False
+
+## 2026-12-11 06:37 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2820s | 权益=?U | halted=False
+
+## 2026-12-11 06:32 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2520s | 权益=?U | halted=False
+
+## 2026-12-11 06:27 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2219s | 权益=?U | halted=False
+
+## 2026-12-11 06:21 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1890s | 权益=?U | halted=False
+
+## 2026-12-11 06:16 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1560s | 权益=?U | halted=False
+
+## 2026-12-11 06:11 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1260s | 权益=?U | halted=False
+
+## 2026-12-11 06:06 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=959s | 权益=?U | halted=False
+
+## 2026-12-11 06:01 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=659s | 权益=?U | halted=False
+
+## 2026-12-11 05:55 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=330s | 权益=?U | halted=False
+
+## 2026-12-11 05:50 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=298s | 权益=?U | halted=False
+
+## 2026-12-11 05:45 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3300s | 权益=?U | halted=False
+
+## 2026-12-11 05:40 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3000s | 权益=?U | halted=False
+
+## 2026-12-11 05:35 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2700s | 权益=?U | halted=False
+
+## 2026-12-11 05:30 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2400s | 权益=?U | halted=False
+
+## 2026-12-11 05:25 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2100s | 权益=?U | halted=False
+
+## 2026-12-11 05:19 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1770s | 权益=?U | halted=False
+
+## 2026-12-11 05:14 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1470s | 权益=?U | halted=False
+
+## 2026-12-11 05:09 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1166s | 权益=?U | halted=False
+
+## 2026-12-11 05:04 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=840s | 权益=?U | halted=False
+
+## 2026-12-11 04:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=540s | 权益=?U | halted=False
+
+## 2026-12-11 04:54 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=240s | 权益=?U | halted=False
+
+## 2026-12-11 04:49 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=238s | 权益=?U | halted=False
+
+## 2026-12-11 04:43 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3810s | 权益=?U | halted=False
+
+## 2026-12-11 04:38 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3500s | 权益=?U | halted=False
+
 ## 2026-12-11 01:00 · TDS引擎异常
 
 service=inactive
