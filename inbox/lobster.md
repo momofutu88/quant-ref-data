@@ -3,6 +3,315 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-18 04:17 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=461s | 权益=?U | halted=False
+
+## 2026-12-18 04:12 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=149s | 权益=?U | halted=False
+
+## 2026-12-18 04:07 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=4040s | 权益=?U | halted=False
+
+## 2026-12-18 04:02 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-18 04:02 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3719s | 权益=?U | halted=False
+
+## 2026-12-18 03:56 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3414s | 权益=?U | halted=False
+
+## 2026-12-18 03:51 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3113s | 权益=?U | halted=False
+
+## 2026-12-18 03:46 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2810s | 权益=?U | halted=False
+
+## 2026-12-18 03:41 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2500s | 权益=?U | halted=False
+
+## 2026-12-18 03:36 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2190s | 权益=?U | halted=False
+
+## 2026-12-18 03:32 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-18 03:31 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1890s | 权益=?U | halted=False
+
+## 2026-12-18 03:26 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1588s | 权益=?U | halted=False
+
+## 2026-12-18 03:21 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1280s | 权益=?U | halted=False
+
+## 2026-12-18 03:16 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=979s | 权益=?U | halted=False
+
+## 2026-12-18 03:11 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=669s | 权益=?U | halted=False
+
+## 2026-12-18 03:06 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=359s | 权益=?U | halted=False
+
+## 2026-12-18 03:01 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-18 03:01 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=58s | 权益=?U | halted=False
+
+## 2026-12-18 02:55 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3950s | 权益=?U | halted=False
+
+## 2026-12-18 02:50 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3630s | 权益=?U | halted=False
+
+## 2026-12-18 02:45 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3319s | 权益=?U | halted=False
+
+## 2026-12-18 02:40 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3017s | 权益=?U | halted=False
+
+## 2026-12-18 02:35 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2712s | 权益=?U | halted=False
+
+## 2026-12-18 02:31 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-18 02:30 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2401s | 权益=?U | halted=False
+
+## 2026-12-18 02:25 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2101s | 权益=?U | halted=False
+
+## 2026-12-18 02:19 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1771s | 权益=?U | halted=False
+
+## 2026-12-18 02:14 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1469s | 权益=?U | halted=False
+
+## 2026-12-18 02:09 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1166s | 权益=?U | halted=False
+
+## 2026-12-18 02:04 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=865s | 权益=?U | halted=False
+
+## 2026-12-18 02:01 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-18 01:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=551s | 权益=?U | halted=False
+
+## 2026-12-18 01:54 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=241s | 权益=?U | halted=False
+
+## 2026-12-18 01:49 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3541s | 权益=?U | halted=False
+
+## 2026-12-18 01:44 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3241s | 权益=?U | halted=False
+
+## 2026-12-18 01:39 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2940s | 权益=?U | halted=False
+
+## 2026-12-18 01:34 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2640s | 权益=?U | halted=False
+
+## 2026-12-18 01:31 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-18 01:28 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2326s | 权益=?U | halted=False
+
+## 2026-12-18 01:23 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2021s | 权益=?U | halted=False
+
+## 2026-12-18 01:18 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1716s | 权益=?U | halted=False
+
+## 2026-12-18 01:13 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1411s | 权益=?U | halted=False
+
+## 2026-12-18 01:08 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1110s | 权益=?U | halted=False
+
+## 2026-12-18 01:03 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=791s | 权益=?U | halted=False
+
+## 2026-12-18 01:01 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-18 00:58 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=480s | 权益=?U | halted=False
+
+## 2026-12-18 00:53 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=180s | 权益=?U | halted=False
+
+## 2026-12-18 00:48 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1077s | 权益=?U | halted=False
+
+## 2026-12-18 00:42 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=755s | 权益=?U | halted=False
+
+## 2026-12-18 00:37 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=448s | 权益=?U | halted=False
+
+## 2026-12-18 00:32 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=141s | 权益=?U | halted=False
+
+## 2026-12-18 00:30 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-18 00:27 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2841s | 权益=?U | halted=False
+
+## 2026-12-18 00:22 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2533s | 权益=?U | halted=False
+
+## 2026-12-18 00:17 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2219s | 权益=?U | halted=False
+
+## 2026-12-18 00:11 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1910s | 权益=?U | halted=False
+
+## 2026-12-18 00:06 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1590s | 权益=?U | halted=False
+
+## 2026-12-18 00:01 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1286s | 权益=?U | halted=False
+
+## 2026-12-18 00:00 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
 ## 2026-12-17 23:56 · TDS引擎异常
 
 service=inactive
