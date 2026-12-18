@@ -3,6 +3,52 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-18 18:14 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3281s | 权益=?U | halted=False
+
+## 2026-12-18 18:09 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2971s | 权益=?U | halted=False
+
+## 2026-12-18 18:07 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-18 18:04 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2670s | 权益=?U | halted=False
+
+## 2026-12-18 17:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2360s | 权益=?U | halted=False
+
+## 2026-12-18 12:04 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=870s | 权益=?U | halted=False
+
+## 2026-12-18 11:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=550s | 权益=?U | halted=False
+
+## 2026-12-18 11:54 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=239s | 权益=?U | halted=False
+
+## 2026-12-18 11:49 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3540s | 权益=?U | halted=False
+
 ## 2026-12-18 11:44 · TDS引擎异常
 
 service=inactive
