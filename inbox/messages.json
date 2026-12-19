@@ -18082,5 +18082,275 @@
   "time": 1797626515,
   "title": "⚠️ 读取账户权益失败",
   "message": "已连续读不到账户权益，本轮跳过风控与下单。\n原因可能是 API 限频、密钥失效或网络异常。\n此期间不会开新仓，也不会平仓。"
+ },
+ {
+  "id": "xCfFSq8cMPIn",
+  "time": 1797626782,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=2180s | 权益=?U | halted=False"
+ },
+ {
+  "id": "tfhYbl4Qc7tT",
+  "time": 1797627087,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=2485s | 权益=?U | halted=False"
+ },
+ {
+  "id": "JPvm17ukoyPQ",
+  "time": 1797627392,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=2790s | 权益=?U | halted=False"
+ },
+ {
+  "id": "bivzIa3MRVYP",
+  "time": 1797627698,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3095s | 权益=?U | halted=False"
+ },
+ {
+  "id": "OSipHQ0lbBgp",
+  "time": 1797628002,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3400s | 权益=?U | halted=False"
+ },
+ {
+  "id": "91MSiPm9ewyx",
+  "time": 1797628309,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3706s | 权益=?U | halted=False"
+ },
+ {
+  "id": "wVjyNd6Cnh5e",
+  "time": 1797628328,
+  "title": "⚠️ 读取账户权益失败",
+  "message": "已连续读不到账户权益，本轮跳过风控与下单。\n原因可能是 API 限频、密钥失效或网络异常。\n此期间不会开新仓，也不会平仓。"
+ },
+ {
+  "id": "eilJMfnpD78I",
+  "time": 1797628622,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=4019s | 权益=?U | halted=False"
+ },
+ {
+  "id": "iaTV7DtO8rDw",
+  "time": 1797628922,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=120s | 权益=?U | halted=False"
+ },
+ {
+  "id": "JywOT74JCJxa",
+  "time": 1797629232,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=431s | 权益=?U | halted=False"
+ },
+ {
+  "id": "dXuYXWW1Ik4n",
+  "time": 1797629542,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=741s | 权益=?U | halted=False"
+ },
+ {
+  "id": "ISgZXh8ezlYR",
+  "time": 1797629852,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=1051s | 权益=?U | halted=False"
+ },
+ {
+  "id": "2nVH74neVa9a",
+  "time": 1797630139,
+  "title": "⚠️ 读取账户权益失败",
+  "message": "已连续读不到账户权益，本轮跳过风控与下单。\n原因可能是 API 限频、密钥失效或网络异常。\n此期间不会开新仓，也不会平仓。"
+ },
+ {
+  "id": "D282DUZa1hL9",
+  "time": 1797630172,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=1371s | 权益=?U | halted=False"
+ },
+ {
+  "id": "tR36hUzjcsNC",
+  "time": 1797630482,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=1680s | 权益=?U | halted=False"
+ },
+ {
+  "id": "IbyPz6Z29GBL",
+  "time": 1797630782,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=1980s | 权益=?U | halted=False"
+ },
+ {
+  "id": "e80umo9rqV2h",
+  "time": 1797631092,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=2291s | 权益=?U | halted=False"
+ },
+ {
+  "id": "eeEDvtWQ3IEb",
+  "time": 1797631400,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=2598s | 权益=?U | halted=False"
+ },
+ {
+  "id": "XZ97cDiFraar",
+  "time": 1797631712,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=2911s | 权益=?U | halted=False"
+ },
+ {
+  "id": "kbA5y5RjnOcS",
+  "time": 1797631951,
+  "title": "⚠️ 读取账户权益失败",
+  "message": "已连续读不到账户权益，本轮跳过风控与下单。\n原因可能是 API 限频、密钥失效或网络异常。\n此期间不会开新仓，也不会平仓。"
+ },
+ {
+  "id": "Kzozm54xeHXM",
+  "time": 1797632042,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3240s | 权益=?U | halted=False"
+ },
+ {
+  "id": "U29l8D310s4j",
+  "time": 1797632342,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3540s | 权益=?U | halted=False"
+ },
+ {
+  "id": "YbvipB8HyJUX",
+  "time": 1797632642,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3841s | 权益=?U | halted=False"
+ },
+ {
+  "id": "LhmkY8ze3MOE",
+  "time": 1797632950,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=4148s | 权益=?U | halted=False"
+ },
+ {
+  "id": "GG6bOrzP5fYn",
+  "time": 1797633272,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=270s | 权益=?U | halted=False"
+ },
+ {
+  "id": "9RMbiXOT2uJf",
+  "time": 1797633582,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=580s | 权益=?U | halted=False"
+ },
+ {
+  "id": "J5ouglxMVjDS",
+  "time": 1797633762,
+  "title": "⚠️ 读取账户权益失败",
+  "message": "已连续读不到账户权益，本轮跳过风控与下单。\n原因可能是 API 限频、密钥失效或网络异常。\n此期间不会开新仓，也不会平仓。"
+ },
+ {
+  "id": "e3iYcIDUpW5d",
+  "time": 1797633888,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=886s | 权益=?U | halted=False"
+ },
+ {
+  "id": "WMoET4c1Wi2f",
+  "time": 1797634202,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=1199s | 权益=?U | halted=False"
+ },
+ {
+  "id": "Sefp4oUa1TV6",
+  "time": 1797634502,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=1499s | 权益=?U | halted=False"
+ },
+ {
+  "id": "26N52a9loQ6u",
+  "time": 1797634804,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=1800s | 权益=?U | halted=False"
+ },
+ {
+  "id": "HRwZR5PWukFF",
+  "time": 1797635108,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=2106s | 权益=?U | halted=False"
+ },
+ {
+  "id": "RKUYLhI6Lh6e",
+  "time": 1797635422,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=2420s | 权益=?U | halted=False"
+ },
+ {
+  "id": "JpHG2FdzqpWD",
+  "time": 1797635573,
+  "title": "⚠️ 读取账户权益失败",
+  "message": "已连续读不到账户权益，本轮跳过风控与下单。\n原因可能是 API 限频、密钥失效或网络异常。\n此期间不会开新仓，也不会平仓。"
+ },
+ {
+  "id": "Cmv0RyyWuK0y",
+  "time": 1797635725,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=2722s | 权益=?U | halted=False"
+ },
+ {
+  "id": "jsrbbNws5OzO",
+  "time": 1797636027,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3024s | 权益=?U | halted=False"
+ },
+ {
+  "id": "daD1Jwx6Te3s",
+  "time": 1797636332,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3330s | 权益=?U | halted=False"
+ },
+ {
+  "id": "f4Uuj1vXCUlE",
+  "time": 1797636652,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3650s | 权益=?U | halted=False"
+ },
+ {
+  "id": "r2mMb1qLjJFi",
+  "time": 1797636962,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=3959s | 权益=?U | halted=False"
+ },
+ {
+  "id": "MmNqB81IYjTy",
+  "time": 1797637262,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=60s | 权益=?U | halted=False"
+ },
+ {
+  "id": "u7BFRuYGNFx0",
+  "time": 1797637385,
+  "title": "⚠️ 读取账户权益失败",
+  "message": "已连续读不到账户权益，本轮跳过风控与下单。\n原因可能是 API 限频、密钥失效或网络异常。\n此期间不会开新仓，也不会平仓。"
+ },
+ {
+  "id": "86TXjfKYUnud",
+  "time": 1797637582,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=380s | 权益=?U | halted=False"
+ },
+ {
+  "id": "Q6teq3zU79Oz",
+  "time": 1797637892,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=690s | 权益=?U | halted=False"
+ },
+ {
+  "id": "5fR8wGkuYnpL",
+  "time": 1797638200,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=999s | 权益=?U | halted=False"
+ },
+ {
+  "id": "vitPWWTJ8BYU",
+  "time": 1797638501,
+  "title": "TDS引擎异常",
+  "message": "service=inactive\nunknown | 日志滞后=1299s | 权益=?U | halted=False"
  }
 ]
