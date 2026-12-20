@@ -3,6 +3,212 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-20 09:37 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=419s | 权益=?U | halted=False
+
+## 2026-12-20 09:32 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=119s | 权益=?U | halted=False
+
+## 2026-12-20 09:26 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3101s | 权益=?U | halted=False
+
+## 2026-12-20 09:23 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-20 09:21 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2790s | 权益=?U | halted=False
+
+## 2026-12-20 09:16 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2480s | 权益=?U | halted=False
+
+## 2026-12-20 09:11 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2171s | 权益=?U | halted=False
+
+## 2026-12-20 09:06 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1860s | 权益=?U | halted=False
+
+## 2026-12-20 09:01 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1560s | 权益=?U | halted=False
+
+## 2026-12-20 08:56 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1260s | 权益=?U | halted=False
+
+## 2026-12-20 08:52 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-20 08:51 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=960s | 权益=?U | halted=False
+
+## 2026-12-20 08:45 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=651s | 权益=?U | halted=False
+
+## 2026-12-20 08:40 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=331s | 权益=?U | halted=False
+
+## 2026-12-20 08:35 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=30s | 权益=?U | halted=False
+
+## 2026-12-20 08:30 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=21s | 权益=?U | halted=False
+
+## 2026-12-20 08:25 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3919s | 权益=?U | halted=False
+
+## 2026-12-20 08:22 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-20 08:20 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3608s | 权益=?U | halted=False
+
+## 2026-12-20 08:15 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3300s | 权益=?U | halted=False
+
+## 2026-12-20 08:10 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2999s | 权益=?U | halted=False
+
+## 2026-12-20 08:05 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2699s | 权益=?U | halted=False
+
+## 2026-12-20 07:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2395s | 权益=?U | halted=False
+
+## 2026-12-20 07:54 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2089s | 权益=?U | halted=False
+
+## 2026-12-20 07:52 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-20 07:49 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1769s | 权益=?U | halted=False
+
+## 2026-12-20 07:44 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1454s | 权益=?U | halted=False
+
+## 2026-12-20 07:39 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1139s | 权益=?U | halted=False
+
+## 2026-12-20 07:33 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=829s | 权益=?U | halted=False
+
+## 2026-12-20 07:28 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=510s | 权益=?U | halted=False
+
+## 2026-12-20 07:23 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=209s | 权益=?U | halted=False
+
+## 2026-12-20 07:22 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-20 07:18 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3500s | 权益=?U | halted=False
+
+## 2026-12-20 07:13 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3181s | 权益=?U | halted=False
+
+## 2026-12-20 07:08 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2880s | 权益=?U | halted=False
+
+## 2026-12-20 07:03 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2580s | 权益=?U | halted=False
+
+## 2026-12-20 06:58 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2280s | 权益=?U | halted=False
+
+## 2026-12-20 06:53 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1980s | 权益=?U | halted=False
+
+## 2026-12-20 06:52 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-20 06:48 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1680s | 权益=?U | halted=False
+
 ## 2026-12-20 06:43 · TDS引擎异常
 
 service=inactive
