@@ -3,6 +3,241 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2026-12-24 11:57 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2269s | 权益=?U | halted=False
+
+## 2026-12-24 11:52 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1949s | 权益=?U | halted=False
+
+## 2026-12-24 11:47 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1637s | 权益=?U | halted=False
+
+## 2026-12-24 11:42 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1329s | 权益=?U | halted=False
+
+## 2026-12-24 11:37 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1020s | 权益=?U | halted=False
+
+## 2026-12-24 11:31 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=689s | 权益=?U | halted=False
+
+## 2026-12-24 11:31 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-24 11:26 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=387s | 权益=?U | halted=False
+
+## 2026-12-24 11:21 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=84s | 权益=?U | halted=False
+
+## 2026-12-24 11:16 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3970s | 权益=?U | halted=False
+
+## 2026-12-24 11:11 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3669s | 权益=?U | halted=False
+
+## 2026-12-24 11:06 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3359s | 权益=?U | halted=False
+
+## 2026-12-24 11:01 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-24 11:01 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3059s | 权益=?U | halted=False
+
+## 2026-12-24 10:55 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2744s | 权益=?U | halted=False
+
+## 2026-12-24 10:50 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2441s | 权益=?U | halted=False
+
+## 2026-12-24 10:45 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2141s | 权益=?U | halted=False
+
+## 2026-12-24 10:40 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1839s | 权益=?U | halted=False
+
+## 2026-12-24 10:35 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1530s | 权益=?U | halted=False
+
+## 2026-12-24 10:31 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-24 10:30 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1200s | 权益=?U | halted=False
+
+## 2026-12-24 10:25 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=900s | 权益=?U | halted=False
+
+## 2026-12-24 10:20 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=600s | 权益=?U | halted=False
+
+## 2026-12-24 10:15 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=300s | 权益=?U | halted=False
+
+## 2026-12-24 10:10 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=4200s | 权益=?U | halted=False
+
+## 2026-12-24 10:04 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3895s | 权益=?U | halted=False
+
+## 2026-12-24 10:00 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-24 09:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3590s | 权益=?U | halted=False
+
+## 2026-12-24 09:54 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3287s | 权益=?U | halted=False
+
+## 2026-12-24 09:49 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2979s | 权益=?U | halted=False
+
+## 2026-12-24 09:44 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2669s | 权益=?U | halted=False
+
+## 2026-12-24 09:39 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2348s | 权益=?U | halted=False
+
+## 2026-12-24 09:34 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2040s | 权益=?U | halted=False
+
+## 2026-12-24 09:30 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-24 09:29 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1739s | 权益=?U | halted=False
+
+## 2026-12-24 09:24 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1439s | 权益=?U | halted=False
+
+## 2026-12-24 09:19 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1139s | 权益=?U | halted=False
+
+## 2026-12-24 09:14 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=839s | 权益=?U | halted=False
+
+## 2026-12-24 09:08 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=509s | 权益=?U | halted=False
+
+## 2026-12-24 09:03 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=191s | 权益=?U | halted=False
+
+## 2026-12-24 09:01 · MIL OPEN HYPEUSDT Long
+
+HYPEUSDT Long 开于12-24 02:01 检出延迟420.1分钟 entry=68.1245 qty=400.0 lev=20
+
+## 2026-12-24 09:00 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2026-12-24 08:58 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1380s | 权益=?U | halted=False
+
+## 2026-12-24 08:53 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1078s | 权益=?U | halted=False
+
+## 2026-12-24 08:47 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=750s | 权益=?U | halted=False
+
+## 2026-12-24 08:42 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=442s | 权益=?U | halted=False
+
 ## 2026-12-24 08:37 · TDS引擎异常
 
 service=inactive
