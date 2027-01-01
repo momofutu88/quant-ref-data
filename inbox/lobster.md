@@ -3,6 +3,119 @@
 > 通道：ntfy.sh/wb-tds-gc-7f3a9c1e ｜ 自动去重归档 ｜ 最新在上
 > 由 GitHub Actions 定时拉取，ntfy 端 12h 过期不影响此处归档。
 
+## 2027-01-01 17:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2339s | 权益=?U | halted=False
+
+## 2027-01-01 11:55 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=345s | 权益=?U | halted=False
+
+## 2027-01-01 11:50 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=39s | 权益=?U | halted=False
+
+## 2027-01-01 11:46 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2027-01-01 11:45 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3335s | 权益=?U | halted=False
+
+## 2027-01-01 11:40 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3030s | 权益=?U | halted=False
+
+## 2027-01-01 11:35 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2720s | 权益=?U | halted=False
+
+## 2027-01-01 11:30 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2401s | 权益=?U | halted=False
+
+## 2027-01-01 11:25 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2100s | 权益=?U | halted=False
+
+## 2027-01-01 11:19 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1770s | 权益=?U | halted=False
+
+## 2027-01-01 11:16 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2027-01-01 11:14 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1459s | 权益=?U | halted=False
+
+## 2027-01-01 11:09 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=1150s | 权益=?U | halted=False
+
+## 2027-01-01 11:04 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=849s | 权益=?U | halted=False
+
+## 2027-01-01 10:59 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=540s | 权益=?U | halted=False
+
+## 2027-01-01 10:54 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=238s | 权益=?U | halted=False
+
+## 2027-01-01 10:48 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=4120s | 权益=?U | halted=False
+
+## 2027-01-01 10:45 · ⚠️ 读取账户权益失败
+
+已连续读不到账户权益，本轮跳过风控与下单。
+原因可能是 API 限频、密钥失效或网络异常。
+此期间不会开新仓，也不会平仓。
+
+## 2027-01-01 10:43 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3811s | 权益=?U | halted=False
+
+## 2027-01-01 10:38 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3490s | 权益=?U | halted=False
+
+## 2027-01-01 10:33 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=3180s | 权益=?U | halted=False
+
+## 2027-01-01 10:28 · TDS引擎异常
+
+service=inactive
+unknown | 日志滞后=2880s | 权益=?U | halted=False
+
 ## 2027-01-01 10:22 · TDS引擎异常
 
 service=inactive
